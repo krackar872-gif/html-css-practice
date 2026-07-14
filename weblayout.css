@@ -1,0 +1,91 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.header{
+    background-color: white;
+    color: blueviolet;
+    text-align: center;
+    padding: 25px;
+}
+.navbar{
+    overflow: hidden;
+    background-color: #444;
+}
+.navbar a, .dropdown .dropbnt {
+    float: left;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 15px 20px;
+    text-decoration: none;
+    
+}
+.navbar a:hover, .dropdown:hover .dropbnt{
+    background-color: #ddd;
+    color: black;
+}
+.dropdown{
+    float: left;
+    overflow: hidden;
+}
+.dropdown .dropbnt{
+    border: none;
+    outline: none;
+    background-color: inherit;
+    margin: 0;
+    cursor: pointer;
+}
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background-color: #f9f9f9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+.dropdown-content a{
+    float: none;
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+}
+.dropdown-content a:hover{
+    background-color: white;
+}
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+.column{
+    padding: 20px;
+}
+.column side{
+    flex: 25%;
+    background-color: #f4f4f4;
+}
+.column middle{
+    flex: 50%;
+    background-color: #e8e8e8;
+}
+.footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    bottom: 0;
+    left: 0;
+    position: fixed;
+    width: 100%;
+}
+@media screen and (max-width:768px){
+    .side, .middle{
+        flex: 100%;
+    }
+    
+} 

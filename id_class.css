@@ -1,0 +1,75 @@
+body{
+    background-image: url(../../Downloads/672ec258-78d5-41c3-bf14-a1e527c910aa.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+}
+h1{
+    color: blue;
+    font-size: 35px;
+    text-align: center;
+    font-style: initial;
+}
+h2{
+    text-align: center;
+    color: blue;
+    font-size: 25px;
+}
+h3{
+    color: pink;
+    background-color: yellow;
+    text-align: left;
+    text-indent: 50px;
+    font-size: 30px;
+    max-width: fit-content;
+}
+h4{
+    color: purple;
+    font-size: 30px;
+    text-align: left;
+    text-indent: 40px;
+}
+h5{
+    color: black;
+    text-align: left;
+    text-indent: 50px;
+}
+h6{
+    color: black;
+    font-size: 25px;
+    text-align: left;
+    text-indent:40px ;
+}
+#p1{
+    color: pink;
+    text-align: right;
+   font-size: 20px;
+   text-align: right;
+}
+#p2{
+    background-color: yellow;
+    color: black;
+    letter-spacing: 2px;
+    font-size: 30px;
+    text-align: right;
+    max-width: fit-content;
+}
+#p3{
+    color: blue;
+    letter-spacing: 2px;
+    font-size: 30px;
+    text-align: right;
+}
+#p4{
+    background-color: blue;
+    color: white;
+    font-size: 30px;
+    text-align: center;
+}
+#p5{
+    border: 1px solid black;
+    text-align: center;
+    background-color: yellow;
+    border-radius: 9px;
+    max-width: fit-content;
+}

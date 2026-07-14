@@ -1,0 +1,23 @@
+P{
+    border: 1px solid black;
+    text-align: center;
+    border-radius: 4px;   
+    color: white;
+    margin-left: 35%;
+    margin-right: 35%;
+    background-color: maroon;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+td{
+    border: 1px solid black;
+    padding: 10x;
+    text-align: center;
+}
+/* first row color */
+tr:first-child
+{    background-color: lightblue;
+    color: white;
+}

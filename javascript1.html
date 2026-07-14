@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    product1=parseInt(prompt("Enter Product1"));
+    product2=parseInt(prompt("Enter product 2"));
+    product3=parseInt(prompt("Enter product 3"));
+    total= product1 + product2 + product3;
+    discount;
+    if(total > 10000)
+    {
+        discount= total* 0.10;
+    }
+    else{
+        discount= total* 0.05;
+    }
+    netamount= total-discount;
+    document.write("total", total);
+    document.write("discount",discount);
+    document.write("netamount",netamount);
+</script>
+</html>
